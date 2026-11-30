@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sync Square and WooCommerce stock without SKUs – Countervane</title>
+<meta name="description" content="Most sync tools need matching SKUs. If your products don't have them, here is how to keep Square and WooCommerce stock in sync anyway.">
+<link rel="canonical" href="https://countervane.github.io/guides/square-woocommerce-sync-without-skus.html">
+<link rel="icon" href="../images/icon.png">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="logo" href="../"><span class="mark">⇄</span>Countervane</a>
+  <nav>
+    <a href="./">Guides</a>
+    <a href="../#pricing">Pricing</a>
+    <a href="../docs/">Setup guide</a>
+    <a class="btn primary" href="https://wordpress.org/plugins/countervane/" style="padding:8px 16px;margin-left:22px;color:#fff">Get it free</a>
+  </nav>
+</div></header>
+<div class="wrap"><article class="article">
+<h1>Sync Square and WooCommerce stock without SKUs</h1>
+<p class="meta">For shops that never got round to SKUs, and don't want to start now</p>
+<p>A SKU is a product code, like <code>TB-01</code>. Many sync tools use it to work out which Square item is which WooCommerce product, so the SKU has to be exactly the same in both places.</p>
+<p>Plenty of small shops don't have SKUs. Products were added over the years, by different people, in two different systems. Adding hundreds of matching codes by hand is tedious, and one typo means that product silently stops syncing.</p>
+
+<h2>Three ways to match products without SKUs</h2>
+<h3>1. Match by name</h3>
+<p>If a product has exactly the same name in Square and WooCommerce, a tool can match them automatically. This covers most products in many shops.</p>
+<h3>2. Link the rest by hand, once</h3>
+<p>For products whose names differ ("Speckled Ceramic Mug" in Square, "Ceramic Mug – Speckled" online), you pick the right product once and the link is remembered. You never need to type a code.</p>
+<h3>3. Add SKUs only where they already exist</h3>
+<p>If some products do have SKUs, those can match automatically and the rest use names or manual links.</p>
+
+<h2>How Countervane handles it</h2>
+<p><a href="https://wordpress.org/plugins/countervane/">Countervane</a> combines all three:</p>
+<ul>
+  <li>Products with the same SKU are matched by SKU.</li>
+  <li>Products with the same name are pre-selected, so you confirm them with one click.</li>
+  <li>Everything else has a search box: type a few letters, pick the product, save.</li>
+</ul>
+<p>Nothing changes until you save. A filter shows only the items that aren't linked yet, so you can work through them in one sitting. Most shops finish in under half an hour.</p>
+<p><img class="shot" src="../images/screenshot-3.jpg" alt="Linking a Square item to a WooCommerce product with a search box"></p>
+
+<h2>Tips</h2>
+<ul>
+  <li>Start with the <b>Not linked</b> filter and work down the list.</li>
+  <li>Items you don't sell online can stay unlinked. They're skipped.</li>
+  <li>For products with sizes or colours, link each size to its matching WooCommerce variation.</li>
+</ul>
+
+<div class="cta">
+  <h3>Try Countervane free</h3>
+  <p>Countervane keeps stock the same in Square and WooCommerce, with or without SKUs. It shows every match before changing anything.</p>
+  <p><a class="btn primary" href="https://wordpress.org/plugins/countervane/">Download free from WordPress.org</a> &nbsp; <a href="../docs/">Read the setup guide</a></p>
+</div>
+</article></div>
+<footer><div class="wrap">
+  <div>© 2026 Countervane. Square is a trademark of Block, Inc. WooCommerce is a trademark of Automattic Inc. Countervane is not affiliated with either.</div>
+  <div><a href="./">Guides</a> · <a href="../docs/">Setup guide</a> · <a href="https://wordpress.org/plugins/countervane/">WordPress.org</a></div>
+</div></footer>
+</body>
+</html>

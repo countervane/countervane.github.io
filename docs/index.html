@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Setup guide – Countervane</title>
+<meta name="description" content="How to install Countervane, connect Square, link products and keep stock in sync with WooCommerce.">
+<link rel="icon" href="../images/icon.png">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="../"><span class="mark">⇄</span>Countervane</a>
+  <nav>
+    <a href="../guides/">Guides</a>
+    <a href="../#pricing">Pricing</a>
+    <a href="./">Setup guide</a>
+    <a class="btn primary" href="https://wordpress.org/plugins/countervane/" style="padding:8px 16px;margin-left:22px;color:#fff">Get it free</a>
+  </nav>
+</div></header>
+
+<div class="wrap doc">
+  <aside>
+    <a href="#before">Before you start</a>
+    <a href="#install">1. Install</a>
+    <a href="#connect">2. Connect Square</a>
+    <a href="#settings">3. Choose settings</a>
+    <a href="#link">4. Check and link products</a>
+    <a href="#sync">5. First sync</a>
+    <a href="#daily">How it works day to day</a>
+    <a href="#pro">Installing Pro</a>
+    <a href="#trouble">Troubleshooting</a>
+  </aside>
+
+  <main>
+    <h1>Setup guide</h1>
+    <p>This takes about ten minutes. You can't break anything by following it: Countervane shows you every match before it changes any stock.</p>
+
+    <h2 id="before">Before you start</h2>
+    <ul>
+      <li>WordPress with <b>WooCommerce</b> installed and active.</li>
+      <li>A <b>Square</b> account with your items in the Square Item Library, and stock tracking turned on for the items you sell online.</li>
+      <li>An administrator or Shop Manager login on your site.</li>
+    </ul>
+    <div class="callout warn"><b>Using the official "WooCommerce Square" plugin?</b> Keep it for card payments if you like, but turn off its product sync in WooCommerce → Settings → Square, or untick "Sync with Square" on products you let Countervane handle. Two plugins changing the same stock would undo each other. Countervane shows a warning if it finds this.</div>
+
+    <h2 id="install">1. Install Countervane</h2>
+    <ol>
+      <li>In WordPress, go to <b>Plugins → Add New Plugin</b>.</li>
+      <li>Search for <b>Countervane</b>, then click <b>Install Now</b> and <b>Activate</b>.</li>
+      <li>Open <b>WooCommerce → Countervane</b>.</li>
+    </ol>
+
+    <h2 id="connect">2. Connect Square</h2>
+    <ol>
+      <li>Click <b>Connect with Square</b>.</li>
+      <li>Sign in to Square if asked, and click <b>Allow</b>. Countervane asks only to read your items and to read and update stock.</li>
+      <li>You're sent back to WordPress and see "Connected with Square".</li>
+    </ol>
+    <p>Access renews automatically, so you don't need to reconnect. To stop syncing, click <b>Disconnect</b>.</p>
+    <img class="shot" src="../images/screenshot-1.jpg" alt="Connected to Square, with location and settings">
+
+    <h2 id="settings">3. Choose your settings</h2>
+    <h3>Location</h3>
+    <p>Pick the Square location whose stock you sell online, usually your shop.</p>
+    <h3>Prices</h3>
+    <p><b>Fill in missing WooCommerce prices from Square</b> (recommended) only sets a price where the WooCommerce product has none. You can also choose to always copy Square's price, or never touch prices. Sale prices are never changed.</p>
+    <h3>New Square items</h3>
+    <ul>
+      <li><b>Create as draft</b> (recommended): new Square items appear in WooCommerce as drafts. Add photos and a description, then publish.</li>
+      <li><b>Create and publish</b>: they go live straight away.</li>
+      <li><b>Do nothing</b>: you link items yourself.</li>
+    </ul>
+    <p>If a WooCommerce product already has the same name, Countervane links to it instead of creating a duplicate.</p>
+    <p>Click <b>Save settings</b>.</p>
+
+    <h2 id="link">4. Check and link products</h2>
+    <p>Click <b>Load Square catalog</b>. This only reads; nothing changes yet.</p>
+    <img class="shot" src="../images/screenshot-2.jpg" alt="Catalog preview">
+    <p>Each row is one Square item. The <b>WooCommerce product</b> column shows how it was matched:</p>
+    <ul>
+      <li><b>Matched by SKU</b>: the SKUs are the same in both places.</li>
+      <li><b>Linked</b>: a saved link, made by you or by an earlier sync.</li>
+      <li><b>Same name found</b>: a WooCommerce product with the same name is pre-selected. Click <b>Save links on this page</b> to confirm.</li>
+      <li><b>Search for a product…</b>: not linked yet.</li>
+    </ul>
+    <p>Stock numbers in <span style="color:#b32d2e;font-weight:600">red</span> differ between Square and WooCommerce. Use the <b>Not linked</b> and <b>Stock differs</b> filters at the top to focus on what needs attention.</p>
+    <h3>To link an item</h3>
+    <ol>
+      <li>Click the box in its row and type part of the WooCommerce product name.</li>
+      <li>Pick the product. For products with sizes or colours, pick the specific variation.</li>
+      <li>Or tick <b>Create a new WooCommerce product</b> to make one from the Square item.</li>
+      <li>Click <b>Save links on this page</b>.</li>
+    </ol>
+    <img class="shot" src="../images/screenshot-3.jpg" alt="Linking with the product search box">
+    <p>Items you don't sell online can stay unlinked. They're simply skipped.</p>
+
+    <h2 id="sync">5. Run the first sync</h2>
+    <p>Click <b>Sync stock now (Square → WooCommerce)</b>. Square's stock is copied to every linked product, and the result appears under <b>Sync history</b>.</p>
+    <img class="shot" src="../images/screenshot-4.jpg" alt="Sync history">
+    <div class="callout">On the first sync, <b>Square's numbers win</b>. If your website stock is more accurate than Square's, correct it in Square first.</div>
+
+    <h2 id="daily">How it works day to day</h2>
+    <ul>
+      <li><b>A sale on your website</b> (or a cancellation, refund or manual stock edit): sent to Square straight away. If Square can't be reached, it's retried automatically, and never applied twice.</li>
+      <li><b>A sale in your shop</b>: reaches WooCommerce on the next sync. With the free plugin, click <b>Sync stock now</b>. With <b>Pro</b>, this happens automatically, usually within a minute or two.</li>
+      <li><b>Item deleted in Square</b>: the WooCommerce product is set to out of stock and unlinked. It isn't deleted, so your page and its reviews stay.</li>
+      <li><b>Sync history</b> keeps the last 5 runs and explains each change. Runs with no changes are grouped together.</li>
+    </ul>
+
+    <h2 id="pro">Installing Pro</h2>
+    <p>Pro adds automatic sync (changes usually arrive within a minute or two) and imports items with sizes or colours as one WooCommerce product with variations.</p>
+    <ol>
+      <li>Start a free trial or buy on the <a href="../#pricing">pricing page</a>. You get an email with a download link and licence key.</li>
+      <li>In WordPress, go to <b>Plugins → Add New Plugin → Upload Plugin</b> and upload <code>countervane-pro.zip</code>. Keep the free Countervane plugin installed; Pro adds to it.</li>
+      <li>Activate it and enter your licence key when asked.</li>
+      <li>In <b>WooCommerce → Countervane</b>, tick <b>Automatic sync</b> and save.</li>
+    </ol>
+
+    <h2 id="trouble">Troubleshooting</h2>
+    <h3>"Not linked to a WooCommerce product"</h3>
+    <p>That Square item has no match. Link it in the catalog preview, or ignore it if you don't sell it online.</p>
+    <h3>"Stock is not tracked in Square"</h3>
+    <p>Turn on stock tracking for that item in your Square Item Library, then sync again.</p>
+    <h3>"A WooCommerce change is still being sent to Square"</h3>
+    <p>A recent online sale hasn't reached Square yet. Countervane leaves that product alone until it has, so the sale isn't undone. It sorts itself out on the next run.</p>
+    <h3>Stock keeps jumping back</h3>
+    <p>Another plugin or app is probably also changing stock. Check that the WooCommerce Square plugin's inventory sync is off for these products (see <a href="#before">Before you start</a>).</p>
+    <h3>"Square access has expired"</h3>
+    <p>Square access was removed or could not be renewed, for example after the app was removed in your Square settings. Syncing pauses until you reconnect. Click <b>Connect with Square</b> again.</p>
+    <h3>Still stuck?</h3>
+    <p>Ask in the <a href="https://wordpress.org/support/plugin/countervane/">support forum</a>. Include a copy of the Sync history lines; they usually show exactly what's happening.</p>
+  </main>
+</div>
+
+<footer><div class="wrap">
+  <div>© 2026 Countervane. Not affiliated with Block, Inc. or Automattic Inc.</div>
+  <div><a href="../guides/">Guides</a> · <a href="../">Home</a> · <a href="https://wordpress.org/plugins/countervane/">WordPress.org</a></div>
+</div></footer>
+</body>
+</html>

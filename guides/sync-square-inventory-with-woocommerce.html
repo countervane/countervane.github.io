@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to sync Square inventory with WooCommerce – Countervane</title>
+<meta name="description" content="Sell in a shop with Square and online with WooCommerce? Here is how to keep stock the same in both, the options you have, and how to avoid overselling.">
+<link rel="canonical" href="https://countervane.github.io/guides/sync-square-inventory-with-woocommerce.html">
+<link rel="icon" href="../images/icon.png">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="logo" href="../"><span class="mark">⇄</span>Countervane</a>
+  <nav>
+    <a href="./">Guides</a>
+    <a href="../#pricing">Pricing</a>
+    <a href="../docs/">Setup guide</a>
+    <a class="btn primary" href="https://wordpress.org/plugins/countervane/" style="padding:8px 16px;margin-left:22px;color:#fff">Get it free</a>
+  </nav>
+</div></header>
+<div class="wrap"><article class="article">
+<h1>How to sync Square inventory with WooCommerce</h1>
+<p class="meta">A practical guide for shops that sell in person and online</p>
+<p>If you sell at the counter with Square and online with WooCommerce, you have two stock numbers for every product. When something sells in the shop, your website doesn't know unless something tells it. That's how the last scarf gets sold twice.</p>
+<p>This guide explains what "syncing" really involves, the options you have, and how to set it up so stock stays correct.</p>
+
+<h2>What a good sync needs to do</h2>
+<ul>
+  <li><b>Shop sales reduce online stock.</b> When Square sells an item, WooCommerce should show one fewer.</li>
+  <li><b>Online orders reduce shop stock.</b> When a WooCommerce order comes in, Square should show one fewer, ideally straight away, because the item might be picked up from the shelf in the meantime.</li>
+  <li><b>Cancellations and refunds put stock back</b> in both places.</li>
+  <li><b>Each product is matched correctly</b> between the two systems. This is where most problems start.</li>
+  <li><b>Nothing is counted twice</b>, even if the internet drops halfway through.</li>
+</ul>
+
+<h2>Your options</h2>
+<h3>1. Update stock by hand</h3>
+<p>Fine for a handful of products that rarely sell. It breaks down quickly: you forget once, and you oversell.</p>
+<h3>2. The official WooCommerce Square plugin</h3>
+<p>The free WooCommerce Square plugin handles card payments and can also sync products and stock. Its sync matches products by <b>SKU</b>, so every product needs the same SKU in Square and in WooCommerce. If your SKUs are already tidy, it's worth trying first.</p>
+<h3>3. A dedicated stock-sync plugin</h3>
+<p>Plugins like <a href="https://wordpress.org/plugins/countervane/">Countervane</a> focus only on stock. Countervane matches by SKU, by product name, or by you picking the product from a search box, so it also works for shops that never set up SKUs. It shows a preview of every match before changing anything.</p>
+
+<h2>Setting up the sync, step by step</h2>
+<ol>
+  <li><b>Turn on stock tracking in Square</b> for every item you sell online. Untracked items can't be synced.</li>
+  <li><b>Decide which system is the source of truth.</b> With Countervane, Square's numbers are copied to WooCommerce on the first sync, so correct Square first if it's off.</li>
+  <li><b>Connect your Square account</b> and pick the location whose stock you also sell online.</li>
+  <li><b>Check the matches.</b> Look for Square items that aren't linked, and for products where the two stock numbers differ.</li>
+  <li><b>Run the first sync</b>, then place a test order online and check that Square goes down by one.</li>
+</ol>
+
+<h2>Avoid running two syncs at once</h2>
+<p>If two tools both change stock for the same product, they undo each other and the numbers jump around. If you keep the WooCommerce Square plugin for payments and use another tool for stock, turn off the WooCommerce Square plugin's product sync. Countervane warns you if it finds a product that both are syncing.</p>
+
+<h2>Common questions</h2>
+<h3>How quickly do shop sales show online?</h3>
+<p>It depends on the tool. With Countervane, online orders reach Square straight away. Shop sales reach WooCommerce when you click "Sync stock now", or automatically with Countervane Pro, usually within a minute or two.</p>
+<h3>What about sizes and colours?</h3>
+<p>Each size or colour has its own stock. Countervane Pro imports Square items with options as one WooCommerce product with variations; in the free version you link each option by hand.</p>
+
+<div class="cta">
+  <h3>Try Countervane free</h3>
+  <p>Countervane keeps stock the same in Square and WooCommerce, with or without SKUs. It shows every match before changing anything.</p>
+  <p><a class="btn primary" href="https://wordpress.org/plugins/countervane/">Download free from WordPress.org</a> &nbsp; <a href="../docs/">Read the setup guide</a></p>
+</div>
+</article></div>
+<footer><div class="wrap">
+  <div>© 2026 Countervane. Square is a trademark of Block, Inc. WooCommerce is a trademark of Automattic Inc. Countervane is not affiliated with either.</div>
+  <div><a href="./">Guides</a> · <a href="../docs/">Setup guide</a> · <a href="https://wordpress.org/plugins/countervane/">WordPress.org</a></div>
+</div></footer>
+</body>
+</html>

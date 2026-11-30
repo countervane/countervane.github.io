@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WooCommerce and Square stock not updating? Common causes and fixes – Countervane</title>
+<meta name="description" content="Stock not syncing between Square and WooCommerce? Check these common causes: untracked items, mismatched SKUs, two syncs fighting, wrong location and more.">
+<link rel="canonical" href="https://countervane.github.io/guides/woocommerce-square-stock-not-updating.html">
+<link rel="icon" href="../images/icon.png">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="logo" href="../"><span class="mark">⇄</span>Countervane</a>
+  <nav>
+    <a href="./">Guides</a>
+    <a href="../#pricing">Pricing</a>
+    <a href="../docs/">Setup guide</a>
+    <a class="btn primary" href="https://wordpress.org/plugins/countervane/" style="padding:8px 16px;margin-left:22px;color:#fff">Get it free</a>
+  </nav>
+</div></header>
+<div class="wrap"><article class="article">
+<h1>WooCommerce and Square stock not updating? Common causes and fixes</h1>
+<p class="meta">A checklist to work through when the numbers don't match</p>
+<p>You sold something in the shop, but your website still shows the old stock. Or an online order didn't reduce Square. Here are the usual causes, roughly from most to least common.</p>
+
+<h2>1. Stock tracking is off in Square</h2>
+<p>If an item doesn't track stock in Square, there's no number to sync. Open the item in your Square Item Library and turn on stock tracking, for each variation if it has sizes or colours.</p>
+
+<h2>2. The products aren't actually matched</h2>
+<p>Many sync tools match by SKU. If the SKU is missing in one system, or differs by one character, that product is quietly skipped. Check a product that isn't updating: are its SKUs identical in both places, including capitals and spaces?</p>
+<p>If your shop doesn't use SKUs, see <a href="square-woocommerce-sync-without-skus.html">how to sync without SKUs</a>.</p>
+
+<h2>3. Two tools are changing the same stock</h2>
+<p>If stock changes, then jumps back a few minutes later, two systems are probably fighting. A common case is the WooCommerce Square plugin's product sync running alongside another inventory tool. Pick one tool for stock and turn off stock sync in the other.</p>
+
+<h2>4. You're syncing the wrong Square location</h2>
+<p>If you have several Square locations, stock is kept per location. Make sure the sync reads the location whose stock you actually sell online.</p>
+
+<h2>5. WooCommerce isn't managing stock for that product</h2>
+<p>In WooCommerce, open the product, go to <b>Inventory</b>, and check that "Manage stock" is ticked. Without it, WooCommerce only shows "In stock" or "Out of stock", not a number.</p>
+
+<h2>6. The connection to Square has expired</h2>
+<p>Square access can expire or be removed, for example if someone removes the app in Square's settings. Look in your sync tool's settings for a message asking you to reconnect.</p>
+
+<h2>7. Shop sales only sync on a schedule</h2>
+<p>Some tools copy Square stock to WooCommerce every few minutes or hours rather than instantly. If the change appears later, that's the schedule, not a fault.</p>
+
+<h2>How Countervane helps you spot these</h2>
+<p><a href="https://wordpress.org/plugins/countervane/">Countervane</a> keeps a plain-English history of every sync. Instead of silently skipping, it tells you why, for example "not linked to a WooCommerce product" or "stock is not tracked in Square". It also warns you when another plugin is syncing the same products.</p>
+<p><img class="shot" src="../images/screenshot-4.jpg" alt="Countervane sync history explaining each change"></p>
+
+<div class="cta">
+  <h3>Try Countervane free</h3>
+  <p>Countervane keeps stock the same in Square and WooCommerce, with or without SKUs. It shows every match before changing anything.</p>
+  <p><a class="btn primary" href="https://wordpress.org/plugins/countervane/">Download free from WordPress.org</a> &nbsp; <a href="../docs/">Read the setup guide</a></p>
+</div>
+</article></div>
+<footer><div class="wrap">
+  <div>© 2026 Countervane. Square is a trademark of Block, Inc. WooCommerce is a trademark of Automattic Inc. Countervane is not affiliated with either.</div>
+  <div><a href="./">Guides</a> · <a href="../docs/">Setup guide</a> · <a href="https://wordpress.org/plugins/countervane/">WordPress.org</a></div>
+</div></footer>
+</body>
+</html>
